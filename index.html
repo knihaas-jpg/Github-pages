@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <!-- Creating form -->
+
+    <form action="" method="get">
+        <label for="Name">Name</label> 
+        <input type="text" id="name" minlength="4" maxlength="9" placeholder="Enter your full Name" required/>
+        <br>
+        <br>
+        <label for="Pass">Password:</label>
+        <input type="password" value="6575" id="pass" readonly/>
+        <br>
+        <br>
+        <label>EMAIL</label>
+        <input type="email"/>
+        <br>
+        <br>
+        <label>Time</label>
+        <input type="time"/>
+        <br>
+        <br>
+
+        <label>Date of Birth:</label>
+        <input type="Date" min="2026-01-01" max="2026-01-30"/>
+        <br>
+        <br>
+        <label>Age</label>
+        <input type="number" min="18" max="50"/>
+        <br>
+        <br>
+        <label>GENDER</label>
+        <input type="radio" name="GENDER"/> Male
+        <input type="radio" name="GENDER"/> Female
+        <br>
+        <br>
+        <label>HOBBIES:</label>
+        <input type="radio" name="HOBBIES"checked/>FOOTBALL
+        <input type="radio" name="HOBBIES"/>CRICKET
+        <br>
+        <br>
+        <label>COUNTRY</label>
+         <select>
+            <option VALUE="1" selected>India</option>
+            <option VALUE="2">UK</option>
+            <option VALUE="3">USA</option>
+         </select>
+         <br>
+         <br>
+         <label>Upload Image</label>
+         <input type="file"/>
+         <br>
+         <br>
+         <input type="checkbox">
+         <label>I AGREE TO THE TERMS</label>
+         <br>
+         <br>
+         <label></label>
+         <input type="submit"/>
+         <input type="reset"/>
+         <button>Register</button>
+
+
+    </form>
+</body>
+</html>
